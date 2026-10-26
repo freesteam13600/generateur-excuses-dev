@@ -1,0 +1,29 @@
+name: Excuse du jour
+on:
+  schedule:
+    - cron: "13 8 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  excuse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tirer l'excuse du jour
+        run: |
+          {
+            echo "## $(date +'%Y-%m-%d')"
+            echo ""
+            echo "> $(python3 excuses.py -n 1 | cut -d' ' -f2-)"
+            echo ""
+          } >> EXCUSES_DU_JOUR.md
+      - name: Publier l'excuse officielle
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add EXCUSES_DU_JOUR.md
+          git diff --cached --quiet || git commit -m "excuse: celle du jour"
+          git push
