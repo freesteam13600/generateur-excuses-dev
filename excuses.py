@@ -30,6 +30,8 @@ EXCUSES = [
     "J'ai un doute sur le sens du mot « done ».",
     "Le client a dit « juste un petit changement ».",
     "C'est un bug, mais un bug produit, donc pour quelqu'un d'autre.",
+    "Le WiFi de la boîte a préféré se reposer.",
+    "C'était pas dans le sprint, donc pas encore dans la réalité.",
 ]
 
 
