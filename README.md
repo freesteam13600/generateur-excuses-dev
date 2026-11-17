@@ -1,3 +1,4 @@
+![excuses CI](https://github.com/freesteam13600/generateur-excuses-dev/actions/workflows/ci.yml/badge.svg)
 # générateur d'excuses de dev
 
 Pour les mornings qui commencent mal.
