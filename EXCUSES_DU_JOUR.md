@@ -6,3 +6,7 @@
 
 > Le WiFi de la boîte a préféré se reposer.
 
+## 2026-12-01
+
+> Une mise à jour de dépendance a tout changé, comme d'hab.
+
