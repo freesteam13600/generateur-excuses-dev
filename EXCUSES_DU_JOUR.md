@@ -14,3 +14,7 @@
 
 > C'est le legacy. Le legacy n'a pas de responsable.
 
+## 2026-12-03
+
+> Le ticket était pas clair, je fais ce que je peux.
+
