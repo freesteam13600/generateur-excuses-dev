@@ -18,3 +18,7 @@
 
 > Le ticket était pas clair, je fais ce que je peux.
 
+## 2026-12-04
+
+> C'est pas moi, c'est le framework.
+
