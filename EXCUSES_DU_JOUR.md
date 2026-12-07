@@ -22,3 +22,7 @@
 
 > C'est pas moi, c'est le framework.
 
+## 2026-12-07
+
+> C'est pas moi, c'est le framework.
+
