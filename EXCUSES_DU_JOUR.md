@@ -26,3 +26,7 @@
 
 > C'est pas moi, c'est le framework.
 
+## 2026-12-08
+
+> L'IA a écrit ce code, je constate juste.
+
