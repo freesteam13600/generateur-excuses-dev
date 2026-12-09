@@ -30,3 +30,7 @@
 
 > L'IA a écrit ce code, je constate juste.
 
+## 2026-12-09
+
+> J'étais en réunion. Toute la journée. Pour rien.
+
