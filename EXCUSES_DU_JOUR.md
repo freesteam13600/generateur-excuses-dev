@@ -42,3 +42,7 @@
 
 > Le pipeline a décidé sinon.
 
+## 2026-12-14
+
+> Git a fait un rebase dans mon dos.
+
