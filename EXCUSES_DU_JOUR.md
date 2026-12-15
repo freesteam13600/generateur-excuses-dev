@@ -46,3 +46,7 @@
 
 > Git a fait un rebase dans mon dos.
 
+## 2026-12-15
+
+> C'est pas moi, c'est le framework.
+
