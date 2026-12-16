@@ -50,3 +50,7 @@
 
 > C'est pas moi, c'est le framework.
 
+## 2026-12-16
+
+> C'était pas dans le sprint, donc pas encore dans la réalité.
+
