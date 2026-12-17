@@ -54,3 +54,7 @@
 
 > C'était pas dans le sprint, donc pas encore dans la réalité.
 
+## 2026-12-17
+
+> C'est un comportement indéterminé, donc pas ma faute.
+
