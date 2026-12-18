@@ -58,3 +58,7 @@
 
 > C'est un comportement indéterminé, donc pas ma faute.
 
+## 2026-12-18
+
+> C'est la prod, c'est toujours la faute de la prod.
+
