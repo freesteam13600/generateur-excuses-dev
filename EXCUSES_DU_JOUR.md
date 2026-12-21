@@ -62,3 +62,7 @@
 
 > C'est la prod, c'est toujours la faute de la prod.
 
+## 2026-12-21
+
+> J'étais en réunion. Toute la journée. Pour rien.
+
