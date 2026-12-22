@@ -66,3 +66,7 @@
 
 > J'étais en réunion. Toute la journée. Pour rien.
 
+## 2026-12-22
+
+> Le ticket était pas clair, je fais ce que je peux.
+
