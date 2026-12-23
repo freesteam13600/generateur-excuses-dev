@@ -70,3 +70,7 @@
 
 > Le ticket était pas clair, je fais ce que je peux.
 
+## 2026-12-23
+
+> J'avais pas de Wi-Fi dans le train.
+
