@@ -74,3 +74,7 @@
 
 > J'avais pas de Wi-Fi dans le train.
 
+## 2026-12-24
+
+> J'ai un doute sur le sens du mot « done ».
+
