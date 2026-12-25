@@ -78,3 +78,7 @@
 
 > J'ai un doute sur le sens du mot « done ».
 
+## 2026-12-25
+
+> Le serveur a fait un reset créatif.
+
