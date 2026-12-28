@@ -82,3 +82,7 @@
 
 > Le serveur a fait un reset créatif.
 
+## 2026-12-28
+
+> J'avais pas de Wi-Fi dans le train.
+
