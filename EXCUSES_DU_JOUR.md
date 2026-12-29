@@ -86,3 +86,7 @@
 
 > J'avais pas de Wi-Fi dans le train.
 
+## 2026-12-29
+
+> C'est un bug connu, il est même pas de moi.
+
