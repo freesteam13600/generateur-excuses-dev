@@ -90,3 +90,7 @@
 
 > C'est un bug connu, il est même pas de moi.
 
+## 2026-12-30
+
+> Y'a eu une migration ce matin, c'est ça.
+
