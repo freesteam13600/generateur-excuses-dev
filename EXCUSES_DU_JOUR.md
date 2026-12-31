@@ -94,3 +94,7 @@
 
 > Y'a eu une migration ce matin, c'est ça.
 
+## 2026-12-31
+
+> L'IA a écrit ce code, je constate juste.
+
