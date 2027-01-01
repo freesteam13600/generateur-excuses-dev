@@ -98,3 +98,7 @@
 
 > L'IA a écrit ce code, je constate juste.
 
+## 2027-01-01
+
+> Le pipeline a décidé sinon.
+
